@@ -1,0 +1,40 @@
+<resources>
+    <!--
+        Simplified Chinese. Every character here must be in res/font/noto_sans_sc.ttf, which is cut
+        down to exactly this file's text: a new character must be added to the font too.
+    -->
+
+    <!-- Instructions panel -->
+    <string name="instructions_eyebrow">空间音频</string>
+    <string name="instructions_title">空间声音游乐场</string>
+    <string name="instructions_body">移动各个物体，探索空间声音；调节音量，开启或关闭它们，打造属于你的声音世界。</string>
+    <string name="instructions_grab_title">抓取与移动</string>
+    <string name="instructions_grab_body">捏住物体，放到任意位置，声音会随之移动。</string>
+    <string name="instructions_sound_title">选择声音</string>
+    <string name="instructions_sound_body">每个物体有 %1$d 种声音。选择一种，或将其关闭。</string>
+    <string name="instructions_volume_title">音量 = 大小</string>
+    <string name="instructions_volume_body">调高音量，它会变大；调低音量，它会变小。</string>
+    <string name="instructions_start">开始体验</string>
+    <string name="instructions_hint">你可以随时重置布局。</string>
+
+    <!-- Settings toolbar -->
+    <string name="settings_how_to_play">玩法说明</string>
+    <string name="settings_reset_layout">重置布局</string>
+    <string name="settings_language_switch">English</string>
+    <string name="settings_language_switch_description">切换到英文</string>
+    <string name="settings_quit">退出</string>
+    <string name="settings_quit_description">退出应用</string>
+    <string name="exit_confirm_title">退出应用？</string>
+    <string name="exit_confirm_body">布局已保存，下次打开时一切都在原处。</string>
+    <string name="exit_confirm_cancel">取消</string>
+
+    <!-- Object controller -->
+    <string name="controller_tones">长音</string>
+    <string name="controller_beats">节拍</string>
+    <string name="controller_volume_down">调低音量</string>
+    <string name="controller_volume_up">调高音量</string>
+    <string name="controller_sound_off">关闭声音</string>
+    <string name="controller_sound_on">开启声音</string>
+    <string name="controller_moving">移动中</string>
+    <string name="controller_release_to_place">松开以放置</string>
+</resources>

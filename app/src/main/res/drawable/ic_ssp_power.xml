@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Power — the object controller's icon, from the app's design. Stroke is white; tint it with
+     Icon(tint = …). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M24 6V24M36.8 13.2C39.3133 15.7142 41.0258 18.9163 41.7216 22.4026C42.4174 25.8888 42.0653 29.503 40.7097 32.7894C39.3541 36.0757 37.0557 38.8871 34.1044 40.869C31.1531 42.8508 27.6811 43.9144 24.1261 43.9255C20.5712 43.9366 17.0925 42.8948 14.1288 40.9315C11.1652 38.9682 8.84924 36.1713 7.47309 32.8935C6.09694 29.6156 5.72221 26.0037 6.39615 22.5132C7.07008 19.0227 8.76251 15.8099 11.26 13.28"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

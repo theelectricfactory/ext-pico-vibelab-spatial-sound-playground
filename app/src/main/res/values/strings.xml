@@ -1,0 +1,46 @@
+<resources>
+    <!-- The launcher and store name: the system shows it, so it is not part of the in-app language. -->
+    <string name="app_name" translatable="false">Spatial Sound Playground</string>
+
+    <!--
+        In-app UI text. English is the default; values-zh/strings.xml holds Simplified Chinese.
+        The app picks between them itself (AppLanguage), so the UI can switch without a restart.
+        Every Chinese character must also be in res/font/noto_sans_sc.ttf, which holds only the
+        characters these strings use.
+    -->
+
+    <!-- Instructions panel -->
+    <string name="instructions_eyebrow">Spatial sound</string>
+    <string name="instructions_title">Spatial Sound Playground</string>
+    <string name="instructions_body">Move the elements to explore spatial sound, change the volume, and turn them on and off to create your own soundscape.</string>
+    <string name="instructions_grab_title">Grab &amp; move</string>
+    <string name="instructions_grab_body">Pinch an object and place it anywhere. Its sound moves with it.</string>
+    <string name="instructions_sound_title">Pick a sound</string>
+    <string name="instructions_sound_body">Each object has %1$d sounds. Choose one, or switch it off.</string>
+    <string name="instructions_volume_title">Volume = size</string>
+    <string name="instructions_volume_body">Turn it up and it grows. Turn it down and it shrinks.</string>
+    <string name="instructions_start">Start playing</string>
+    <string name="instructions_hint">You can reset the layout anytime.</string>
+
+    <!-- Settings toolbar -->
+    <string name="settings_how_to_play">How to play</string>
+    <string name="settings_reset_layout">Reset layout</string>
+    <!-- The button names the language it switches TO, in that language. -->
+    <string name="settings_language_switch">中文</string>
+    <string name="settings_language_switch_description">Switch to Chinese</string>
+    <string name="settings_quit">Exit</string>
+    <string name="settings_quit_description">Exit the app</string>
+    <string name="exit_confirm_title">Exit the app?</string>
+    <string name="exit_confirm_body">Your layout is saved, so everything will be where you left it.</string>
+    <string name="exit_confirm_cancel">Cancel</string>
+
+    <!-- Object controller -->
+    <string name="controller_tones">Tones</string>
+    <string name="controller_beats">Beats</string>
+    <string name="controller_volume_down">Volume down</string>
+    <string name="controller_volume_up">Volume up</string>
+    <string name="controller_sound_off">Turn sound off</string>
+    <string name="controller_sound_on">Turn sound on</string>
+    <string name="controller_moving">Moving</string>
+    <string name="controller_release_to_place">Release to place</string>
+</resources>

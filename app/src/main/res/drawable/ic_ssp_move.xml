@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Move — the object controller's icon, from the app's design. Stroke is white; tint it with
+     Icon(tint = …). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <path
+        android:pathData="M20 3.33333V20M25 8.33333L20 3.33333L15 8.33333M20 20V36.6667M20 20H3.33333M20 20H36.6667M15 31.6667L20 36.6667L25 31.6667M31.6667 25L36.6667 20L31.6667 15M8.33333 25L3.33333 20L8.33333 15"
+        android:strokeWidth="2.91667"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

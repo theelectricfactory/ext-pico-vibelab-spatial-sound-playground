@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The room's spatial mesh, so real objects hide the shapes and their light reaches the room.
+         A runtime permission: LaunchActivity asks for it. -->
+    <uses-permission android:name="com.picovr.permission.SPATIAL_DATA" />
+
+    <application
+        android:name=".platform.SpatialApplication"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_spatial_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_spatial_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SpatialApp">
+
+        <activity
+            android:name=".platform.LaunchActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SpatialApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Default Stage Configuration: the app opens straight into this full-space Stage. -->
+
+            <!-- The unique name/id of the Stage -->
+            <meta-data
+                android:name="pico.spatial.stage.id"
+                android:value="SoundPlaygroundStage" />
+
+            <!-- Style of the Stage
+                "0": StageStyle.Automatic, decided by the system
+                "1": StageStyle.Mixed, virtual content over the real room's video see-through
+                "2": StageStyle.Progressive, adjustable immersion
+                "3": StageStyle.Full, virtual only: needs a skybox and IBL, or the room renders black
+             -->
+            <meta-data
+                android:name="pico.spatial.stage.style"
+                android:value="1" />
+
+        </activity>
+    </application>
+
+</manifest>
