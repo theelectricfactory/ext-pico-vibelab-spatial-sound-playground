@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pico.theelectricfactory.vibelab.spatialsoundplayground"
+        applicationId = "com.theelectricfactory.vibelab.spatialsoundplayground"
         minSdk = 35
         targetSdk = 35
         versionCode = 1
@@ -52,7 +52,6 @@ dependencies {
     implementation(libs.design)
     implementation(libs.tracking)
     implementation(libs.sense)
-    implementation(project(":editor-asset"))
 }
 
 // Load-bearing: SpatialUI ships its own fork of compose.ui / compose.foundation under

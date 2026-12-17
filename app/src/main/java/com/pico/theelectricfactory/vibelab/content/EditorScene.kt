@@ -5,20 +5,21 @@ import com.pico.spatial.core.ecs.resource.AssetBundle
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-/** Matches `spatial { name = "editor-asset" }` in `editor-asset/build.gradle`. */
+/** The bundle packed from the Spatial Editor project, included in `app/src/main/assets/`. */
 private const val SCENE_BUNDLE = "editor-asset.bundle"
 
-/** The basename of the Spatial Editor scene file packed into that bundle. */
-private const val SCENE_NAME = "MyScene"
+/**
+ * The scene's name inside that bundle: its path under the Spatial Editor project's `Sources/`,
+ * without the extension — `runtimeSceneKey` in `editor-asset.scenes.json`.
+ */
+private const val SCENE_NAME = "Scenes/MyScene"
 
 /**
- * Loads the scene authored in `:editor-asset`.
+ * Loads the scene authored in the Spatial Editor project, `editor-asset/`.
  *
- * The `:editor-asset` module repacks the bundle on every build, so editing the scene in Spatial
- * Editor needs no manual packaging step. Load off the main thread, and close the bundle straight
- * after — the [Entity] outlives the handle.
- *
- * Every call returns a fresh [Entity], so the volume and the Stage each own their own copy.
+ * The bundle is packed by hand, not by the build: after editing the scene, pack it again into
+ * `app/src/main/assets/`. Load off the main thread, and close the bundle straight after — the
+ * [Entity] outlives the handle.
  */
 internal suspend fun loadEditorScene(): Entity {
     val bundle = withContext(Dispatchers.IO) { AssetBundle.load("asset://$SCENE_BUNDLE") }
